@@ -1,0 +1,26 @@
+{
+  "extName": { "message": "Clean Link Copy" },
+  "extDescription": { "message": "Copiază linkuri fără codurile de urmărire (utm, fbclid, gclid și altele). Funcționează offline și nu colectează date." },
+  "cmdCopyPage": { "message": "Copiază linkul curat al paginii" },
+  "menuCopyLink": { "message": "Copiază linkul curat" },
+  "menuCopyPage": { "message": "Copiază linkul curat al paginii" },
+  "popupCleanLabel": { "message": "Linkul curat al acestei pagini" },
+  "popupPastedLabel": { "message": "Varianta curată a linkului lipit" },
+  "popupCopy": { "message": "Copiază linkul curat" },
+  "popupPasteLabel": { "message": "Sau lipește orice link ca să-l cureți" },
+  "popupPastePlaceholder": { "message": "https://…" },
+  "popupPrivacy": { "message": "Totul se întâmplă pe dispozitivul tău. Nu se colectează și nu se trimit date." },
+  "popupTotal": {
+    "message": "Coduri de urmărire eliminate până acum: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "statusRemoved": {
+    "message": "Am eliminat $COUNT$ elemente de urmărire.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "statusAlreadyClean": { "message": "Linkul e deja curat." },
+  "statusCopied": { "message": "Copiat." },
+  "statusCopyFailed": { "message": "Nu am putut copia. Selectează textul și apasă Ctrl+C." },
+  "statusInvalid": { "message": "Asta nu pare a fi un link." },
+  "statusNoPage": { "message": "Pagina nu are link. Lipește unul mai jos." }
+}

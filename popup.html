@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="20" height="20">
+    <h1 data-i18n="extName"></h1>
+  </header>
+
+  <section>
+    <label for="out" data-i18n="popupCleanLabel"></label>
+    <textarea id="out" rows="4" readonly spellcheck="false"></textarea>
+    <p id="status" class="muted"></p>
+    <button id="copy" type="button" data-i18n="popupCopy"></button>
+  </section>
+
+  <section class="paste">
+    <label for="in" data-i18n="popupPasteLabel"></label>
+    <input id="in" type="url" data-i18n-placeholder="popupPastePlaceholder" spellcheck="false">
+  </section>
+
+  <footer>
+    <span id="total" class="muted"></span>
+    <span class="muted" data-i18n="popupPrivacy"></span>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
