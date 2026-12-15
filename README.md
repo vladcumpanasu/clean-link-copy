@@ -1,4 +1,4 @@
-# Clean Link Copy: ghid de instalare, testare și publicare
+# LinkRinse (fost Clean Link Copy): ghid de instalare, testare și publicare
 
 Extensia scoate codurile de urmărire din linkuri (utm_..., fbclid, gclid, si de la YouTube/Spotify, redirecționările Google și Facebook, linkurile lungi de Amazon) și copiază linkul curat.
 
@@ -17,11 +17,11 @@ Interfața e în română dacă Chrome e în română și în engleză în rest.
 
 ## Pasul 1. Instalează-o la tine (gratuit, 2 minute)
 
-1. Dezarhivează `clean-link-copy-1.0.0.zip` într-un folder, de exemplu `Documente/clean-link-copy`.
+1. Dezarhivează `linkrinse-1.0.1.zip` într-un folder, de exemplu `Documente/clean-link-copy`.
 2. În Chrome, deschide `chrome://extensions`.
 3. Activează **Developer mode** (comutatorul din dreapta sus).
 4. Apasă **Load unpacked** și alege folderul de la pasul 1, cel în care se află `manifest.json`.
-5. Fixează extensia în bară: iconița de puzzle → pinul de lângă „Clean Link Copy”.
+5. Fixează extensia în bară: iconița de puzzle → pinul de lângă „LinkRinse”.
 
 ## Pasul 2. Testează-o (10 minute)
 
@@ -42,7 +42,7 @@ Dacă ceva nu merge, în `chrome://extensions` apasă **Errors** sub extensie, c
 
 1. Intră pe `https://chrome.google.com/webstore/devconsole`, acceptă termenii și plătește taxa.
 2. La **Account**, completează datele. La întrebarea despre statutul de comerciant (trader, cerință UE), alege **non-trader** cât timp extensia e gratuită și nu câștigi bani din ea.
-3. **New item** → încarcă `clean-link-copy-1.0.0.zip` așa cum e, fără să-l dezarhivezi.
+3. **New item** → încarcă `linkrinse-1.0.1.zip` așa cum e, fără să-l dezarhivezi.
 4. Completează fișa cu textele din secțiunile de mai jos.
 5. Pentru capturi de ecran (minimum una, 1280×800), fă un screenshot cu fereastra extensiei deschisă peste o pagină.
 6. **Privacy policy:** textul trebuie să fie la un link public. Cel mai simplu: creezi un repo public pe GitHub cu codul extensiei și pui textul în `PRIVACY.md`. Linkul către fișier e linkul politicii. Codul public e și argumentul tău de încredere.
@@ -50,7 +50,7 @@ Dacă ceva nu merge, în `chrome://extensions` apasă **Errors** sub extensie, c
 
 ### Text pentru fișa din magazin (în engleză)
 
-**Name:** Clean Link Copy
+**Name:** LinkRinse – Copy Clean Links Without Tracking (din manifest, se completează singur)
 
 **Summary (max 132 caractere):** Copy links without tracking junk (utm, fbclid, gclid, si). One click, works offline, collects zero data.
 
@@ -59,7 +59,7 @@ Dacă ceva nu merge, în `chrome://extensions` apasă **Errors** sub extensie, c
 ```
 Links you copy are full of tracking junk: utm_source, fbclid, gclid, YouTube's si=, Google and Facebook redirect wrappers, 300-character Amazon links.
 
-Clean Link Copy removes it and copies a short, clean link.
+LinkRinse removes it and copies a short, clean link.
 
 • Click the toolbar icon to see and copy the clean link of the current page
 • Right-click any link → "Copy clean link"
@@ -89,9 +89,9 @@ Privacy first:
 ### Politica de confidențialitate (pune textul în `PRIVACY.md` pe GitHub)
 
 ```
-# Privacy Policy — Clean Link Copy
+# Privacy Policy — LinkRinse
 
-Clean Link Copy does not collect, store, transmit or sell any personal data.
+LinkRinse does not collect, store, transmit or sell any personal data.
 
 All link cleaning happens locally in your browser. The extension makes no network requests.
 The only thing it stores is a single number on your device (how many tracking parameters it has removed),

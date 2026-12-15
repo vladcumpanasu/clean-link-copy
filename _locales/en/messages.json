@@ -1,26 +1,69 @@
 {
-  "extName": { "message": "Clean Link Copy" },
-  "extDescription": { "message": "Copy links without tracking junk (utm, fbclid, gclid and more). Works offline, collects no data." },
-  "cmdCopyPage": { "message": "Copy clean link of this page" },
-  "menuCopyLink": { "message": "Copy clean link" },
-  "menuCopyPage": { "message": "Copy clean link of this page" },
-  "popupCleanLabel": { "message": "Clean link of this page" },
-  "popupPastedLabel": { "message": "Clean version of the pasted link" },
-  "popupCopy": { "message": "Copy clean link" },
-  "popupPasteLabel": { "message": "Or paste any link to clean it" },
-  "popupPastePlaceholder": { "message": "https://…" },
-  "popupPrivacy": { "message": "Everything happens on your device. No data is collected or sent." },
+  "extName": {
+    "message": "LinkRinse – Copy Clean Links Without Tracking"
+  },
+  "appName": {
+    "message": "LinkRinse"
+  },
+  "extDescription": {
+    "message": "Copy links without tracking junk (utm, fbclid, gclid and more). Works offline, collects no data."
+  },
+  "cmdCopyPage": {
+    "message": "Copy clean link of this page"
+  },
+  "menuCopyLink": {
+    "message": "Copy clean link"
+  },
+  "menuCopyPage": {
+    "message": "Copy clean link of this page"
+  },
+  "popupCleanLabel": {
+    "message": "Clean link of this page"
+  },
+  "popupPastedLabel": {
+    "message": "Clean version of the pasted link"
+  },
+  "popupCopy": {
+    "message": "Copy clean link"
+  },
+  "popupPasteLabel": {
+    "message": "Or paste any link to clean it"
+  },
+  "popupPastePlaceholder": {
+    "message": "https://…"
+  },
+  "popupPrivacy": {
+    "message": "Everything happens on your device. No data is collected or sent."
+  },
   "popupTotal": {
     "message": "Trackers removed so far: $COUNT$",
-    "placeholders": { "count": { "content": "$1" } }
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
   },
   "statusRemoved": {
     "message": "Removed $COUNT$ tracking part(s).",
-    "placeholders": { "count": { "content": "$1" } }
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
   },
-  "statusAlreadyClean": { "message": "This link is already clean." },
-  "statusCopied": { "message": "Copied." },
-  "statusCopyFailed": { "message": "Could not copy. Select the text and press Ctrl+C." },
-  "statusInvalid": { "message": "That does not look like a link." },
-  "statusNoPage": { "message": "No link on this page. Paste one below." }
+  "statusAlreadyClean": {
+    "message": "This link is already clean."
+  },
+  "statusCopied": {
+    "message": "Copied."
+  },
+  "statusCopyFailed": {
+    "message": "Could not copy. Select the text and press Ctrl+C."
+  },
+  "statusInvalid": {
+    "message": "That does not look like a link."
+  },
+  "statusNoPage": {
+    "message": "No link on this page. Paste one below."
+  }
 }

@@ -1,4 +1,4 @@
-// Clean Link Copy — link cleaning logic.
+// LinkRinse — link cleaning logic.
 // Runs entirely on the user's device. No network requests, no data leaves the browser.
 
 // Exact query parameter names that only exist for tracking.
