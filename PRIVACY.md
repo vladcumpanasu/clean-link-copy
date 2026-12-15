@@ -1,6 +1,6 @@
-# Privacy Policy — Clean Link Copy
+# Privacy Policy — LinkRinse
 
-Clean Link Copy does not collect, store, transmit or sell any personal data.
+LinkRinse does not collect, store, transmit or sell any personal data.
 
 All link cleaning happens locally in your browser. The extension makes no network requests.
 The only thing it stores is a single number on your device (how many tracking parameters it has removed),
